@@ -125,6 +125,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "BAGGAGE CAROUSEL",
+        "description": "BAGGAGE CAROUSEL — baggage carousel face, airport\nThe screen shows an airport baggage carousel: a loop of stainless-steel conveyor belt marked 00 to 55, a black sign in the middle showing the hour, and a blue screen below with the date, steps, heart rate, battery and temperature\nThe belt moves forward one step every second, and the blue suitcases slide along with it; the red suitcase is stuck in the slot for the current minute, gets jolted by the belt, then settles back in place. On the minute, a blue suitcase rushes up and knocks the red suitcase forward one slot, bounces off the screen itself, then drops back onto the belt in front of the red suitcase; in AOD only the dark-gray carousel outline remains, with the hour and minutes in the middle\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好\nPaid face resources will be updated later through the Afdian platform built into AstroBox"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
