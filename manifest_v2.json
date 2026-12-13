@@ -129,6 +129,10 @@
       "en": {
         "name": "BAGGAGE CAROUSEL",
         "description": "BAGGAGE CAROUSEL — baggage carousel face, airport\nThe screen shows an airport baggage carousel: a loop of stainless-steel conveyor belt marked 00 to 55, a black sign in the middle showing the hour, and a blue screen below with the date, steps, heart rate, battery and temperature\nThe belt moves forward one step every second, and the blue suitcases slide along with it; the red suitcase is stuck in the slot for the current minute, gets jolted by the belt, then settles back in place. On the minute, a blue suitcase rushes up and knocks the red suitcase forward one slot, bounces off the screen itself, then drops back onto the belt in front of the red suitcase; in AOD only the dark-gray carousel outline remains, with the hour and minutes in the middle\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好\nPaid face resources will be updated later through the Afdian platform built into AstroBox"
+      },
+      "ja": {
+        "name": "手荷物ターンテーブル BAGGAGE CAROUSEL",
+        "description": "BAGGAGE CAROUSEL — 手荷物ターンテーブルの文字盤、空港\n画面には空港の手荷物ターンテーブル。ステンレスのベルトコンベアがぐるりと一周し、00 から 55 までの目盛りが付いています。真ん中の黒い案内板に時を表示し、下の青い画面には日付、歩数、心拍数、バッテリー、温度が表示されます\nベルトは 1 秒ごとに一歩ずつ進み、青いスーツケースがそれに乗って滑っていきます。赤いスーツケースは今の分の枠に引っかかっていて、ベルトに引っ張られて揺れてはまた元の位置に戻ります。ちょうど分が変わると、青いスーツケースが駆け上がって赤いスーツケースを一枠前へ押し出し、自分は画面の外へ弾き飛ばされてから、赤いスーツケースの前でベルトに落ちて戻ります。常時表示(AOD)では暗いグレーのターンテーブルの輪郭だけが残り、真ん中に時と分が表示されます\n現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro に対応しています\nAstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください。\n今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきます"
       }
     },
     "enableAstroBoxCreatorFeatures": true
